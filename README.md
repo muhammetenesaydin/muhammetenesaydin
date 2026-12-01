@@ -63,7 +63,7 @@ class MuhammetEnesAydin:
 | :--- | :--- |
 | Robotics & Autonomy | ROS 2 (Humble), Gazebo, ArduPilot, PX4, MAVLink, MoveIt 2, RViz2, PlotJuggler, 3D RRT/RRT*, MPC |
 | AI & Computer Vision | PyTorch, OpenCV, TensorRT (FP16/INT8), YOLOv7/v8, DeepSORT, ByteTrack, MediaPipe, Scikit-learn, TabPFN |
-| Embedded & Hardware | ESP32, Arduino, LoRa, CAN Bus, PCB Design, Stepper Drivers, Linux/Ubuntu, Docker, Make |
+| Embedded & Hardware | Nvida Jetson, STM32, ESP32, Arduino, LoRa, CAN Bus, PCB Design, Stepper Drivers, Linux/Ubuntu, Docker, Make |
 | Security & Web | CAN-OCPP Anomaly Detection, FastAPI, Flask, React, PostgreSQL, Gemini API, C2 Interfaces |
 ---
 
