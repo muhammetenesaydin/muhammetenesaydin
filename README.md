@@ -37,7 +37,7 @@ class MuhammetEnesAydin:
     focus     = ["Robotics", "Computer Vision", "Embedded & Security"]
     autonomy  = ["ROS 2 Humble", "Gazebo", "ArduPilot", "MoveIt 2", "MPC"]
     ai_vision = ["PyTorch", "YOLOv7/v8", "TensorRT (150 FPS)", "OpenCV"]
-    hardware  = ["ESP32", "LoRa", "PCB Design", "CAN / OCPP Protocols"]
+    hardware  = [" Nvida Jetson", "STM32", "ESP32", "LoRa", "PCB Design", "CAN / OCPP Protocols"]
     web_stack = ["FastAPI", "React.js", "PostgreSQL", "Gemini API"]
     mindset   = "Simulation -> Optimization -> Field Deployment"
 ```
