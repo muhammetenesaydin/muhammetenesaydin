@@ -49,24 +49,6 @@ class MuhammetEnesAydin:
   <img src="./assets/giphy-2.gif" height="220" alt="Robotics Animation" />
 </p>
 
-
-##  Tech Stack & Core Domains
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,cpp,c,cs,js,bash,cmake,git,ros,pytorch,tensorflow,opencv,ubuntu,arduino,raspberrypi,linux,docker,githubactions,flask,qt,postgres,mongodb,redis,vscode&perline=12" alt="Tech Stack Icons" />
-  <br><br>
-  <img src="https://img.shields.io/badge/Gazebo-FF6600?style=for-the-badge&logo=gazebo&logoColor=white" alt="Gazebo" />
-  <img src="https://img.shields.io/badge/NVIDIA_TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA TensorRT" />
-</p>
-
-| Domain | Stack |
-| :--- | :--- |
-| Robotics & Autonomy | ROS 2 (Humble), Gazebo, ArduPilot, PX4, MAVLink, MoveIt 2, RViz2, PlotJuggler, 3D RRT/RRT*, MPC |
-| AI & Computer Vision | PyTorch, OpenCV, TensorRT (FP16/INT8), YOLOv7/v8, DeepSORT, ByteTrack, MediaPipe, Scikit-learn, TabPFN |
-| Embedded & Hardware | Nvida Jetson, STM32, ESP32, Arduino, LoRa, CAN Bus, PCB Design, Stepper Drivers, Linux/Ubuntu, Docker, Make |
-| Security & Web | CAN-OCPP Anomaly Detection, FastAPI, Flask, React, PostgreSQL, Gemini API, C2 Interfaces |
----
-
 ##  Portfolio
 
 <p align="center">
